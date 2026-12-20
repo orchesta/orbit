@@ -23,7 +23,7 @@ RUN CGO_ENABLED=0 GOOS=${TARGETOS} GOARCH=${TARGETARCH} \
     -ldflags "-s -w -X github.com/orchesta/orbit/internal/buildinfo.Version=${VERSION}" \
     -o /orbit ./cmd/orbit
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 LABEL org.opencontainers.image.source="https://github.com/orchesta/orbit" \
       org.opencontainers.image.description="Orbit CLI: orbit scan for CI builds" \
