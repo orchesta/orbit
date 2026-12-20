@@ -35,7 +35,7 @@ RUN CGO_ENABLED=0 GOOS=${TARGETOS} GOARCH=${TARGETARCH} go build -trimpath -ldfl
 # ============================================
 # Stage 3: Production runtime
 # ============================================
-FROM alpine:3.24
+FROM alpine:3.25
 
 LABEL org.opencontainers.image.source="https://github.com/orchesta/orbit" \
       org.opencontainers.image.description="Orbit server: dependency and vulnerability scanner with web UI" \
